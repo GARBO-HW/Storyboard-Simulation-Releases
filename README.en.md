@@ -22,7 +22,9 @@ Paste or drop in a script (Word or text file), let AI break it into shots, or ad
 
 ![Script](docs/images/script.png)
 
-The shot list holds each shot's size, angle, camera move, duration, characters and dialogue, in a table or card view, with CSV import and export.
+The shot list holds each shot's size, angle, camera move, duration, characters and dialogue, in a table or card view (click a card's frame to enlarge it), with CSV import and export. When the script changes, each shot's script passage moves with it.
+
+With no shot selected, the right side shows the project check: length, shots that lost their script passage, dialogue too long for the shot, axis jumps (180-degree rule) and more, most with a one-click fix.
 
 ![Shot list](docs/images/shots.png)
 
