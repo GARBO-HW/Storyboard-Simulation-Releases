@@ -62,11 +62,14 @@ Lighting presets (day, golden hour, night, indoor…), sun direction and height,
 
 ### ✨ AI assistance (optional)
 
-- Break a script into shots and fill in camera settings
-- 🎬 Prepare the stage in one click: set dressing, poses and expressions, camera moves
+- 🔍 Proofread the script before splitting: find missing places or times, characters without an introduction and lines without a speaker; fixes become edit cards
+- Break a script into shots (one per section, standard or fine) and fill in camera settings; durations follow the target length, and likely typos are listed first
+- 🎬 Prepare the stage in one click: set dressing, blocking (characters can walk several legs and turn, and the camera follows) with poses and expressions, camera moves
+- 🖼 Frames and stage for many shots: draw storyboard frames, then build the set, characters and camera from each frame; character photos win over text in frames
 - Edit shots with one sentence (e.g. "make shot 3 a close-up")
 - 🔁 Redo this shot: regenerate only the shot you are not happy with
-- Build a similar 3D set from a location photo, and generate storyboard frames
+- Build a similar 3D set from a location photo; write character looks from photos, or compare look notes with photos to see where they disagree
+- 📋 AI job log: what each AI run did, how long it took, and the error when it failed
 
 ### 🎓 Built-in tutorial
 
