@@ -58,6 +58,8 @@ Lighting presets (day, golden hour, night, indoor…), sun direction and height,
 
 - **Storyboard PDF**: several layouts and frames per page, with a preview
 - **Animatic MP4**: the stage camera view with sound
+- **Frames + prompts / stage views + prompts**: one image per shot plus a single prompt file
+- **Video prompts**: one plain paragraph per shot that can be pasted into Flow, Seedance, Kling and similar tools; transitions, continuity and dubbing go into separate editing notes
 - **Versions**: save a version before big changes, then compare or restore; keep separate edit versions
 
 ![Storyboard PDF export](docs/images/sheet-pdf.png)
