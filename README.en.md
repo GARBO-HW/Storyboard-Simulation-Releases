@@ -66,6 +66,8 @@ Lighting presets (day, golden hour, night, indoor…), sun direction and height,
 
 - 🔍 Proofread the script before splitting: find missing places or times, characters without an introduction and lines without a speaker; fixes become edit cards
 - Break a script into shots (one per section, standard or fine) and fill in camera settings; durations follow the target length, and likely typos are listed first. Afterwards you can have frames drawn first and the stage built from them, draw frames only, or build the stage directly
+- Visual impact: calm, normal or strong, followed by AI shot breakdown, AI director and camera design; "⚡ 加強運鏡" strengthens shots already set up, without AI
+- After changing a frame you can rebuild the stage from it; "清空舞台…" clears only the stage and keeps the shot and its frame
 - 🎬 Prepare the stage in one click: set dressing, blocking (characters can walk several legs and turn, and the camera follows) with poses and expressions, camera moves
 - 🖼 Frames and stage for many shots: draw storyboard frames, then build the set, characters and camera from each frame; character photos win over text in frames
 - Edit shots with one sentence (e.g. "make shot 3 a close-up")
