@@ -117,7 +117,7 @@ Updates never touch your projects: they live in folders you choose.
 ## FAQ
 
 **Where are projects saved?**
-When you create a project you pick an empty folder; the project file (`.sbsproj`) and asset folders all go inside it. Copy the whole folder to another computer to keep working there.
+When you create a project you pick where it goes. If you pick a drive or a folder that already has files, a new folder named after the project is created there; an empty folder is used as is. The project file (`.sbsproj`) and asset folders all go in that one folder. Copy the whole folder to another computer to keep working there.
 
 **I broke something. What now?**
 Every change is saved automatically and Ctrl+Z undoes it step by step; **🕘 Versions** restores an earlier saved version.
