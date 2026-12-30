@@ -98,7 +98,7 @@ The installer is not code-signed, so Windows SmartScreen may stop it the first t
 Every manual feature works without AI. To use AI, install and sign in to one of these (the app detects it automatically):
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) (`claude`)
-- [Codex CLI](https://github.com/openai/codex) (`codex`, also used to generate storyboard frames)
+- Codex: either the desktop app or the [Codex CLI](https://github.com/openai/codex), signed in (also used to generate storyboard frames)
 
 AI voices use [ElevenLabs](https://elevenlabs.io/) with your own API key (entered in the app's Settings).
 

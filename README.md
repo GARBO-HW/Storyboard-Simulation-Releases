@@ -96,7 +96,7 @@
 不用 AI 也能使用所有手動功能。要用 AI 時，在電腦上安裝並登入下面其中一個（軟體會自動偵測）：
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code)（`claude`）
-- [Codex CLI](https://github.com/openai/codex)（`codex`，也用來產生分鏡圖）
+- Codex：桌面版或 [Codex CLI](https://github.com/openai/codex) 裝其中一個並登入就可以（也用來產生分鏡圖）
 
 AI 配音使用 [ElevenLabs](https://elevenlabs.io/)，需要自己的 API 金鑰（在軟體的「設定」裡填入）。
 
